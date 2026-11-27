@@ -4,6 +4,8 @@ Claude plugin for Dialog merchants. It bundles the Dialog connector with skills 
 
 The `improve-search` skill starts from the searches your shoppers type and do not find, proposes the smallest search setting that fixes each one (synonym, pinned product, redirection, searchable field, typo tolerance), tests it on a draft against your published settings, and publishes only after you agree. Ask: "help me improve my search".
 
+The `apply-brand-appearance` skill proposes the look of your assistant and of its product-page block from your brand (colours, fonts, a brand guide or a screenshot of your store), checks the text stays readable, and applies it only after you agree.
+
 ## Install
 
 1. In Claude, open Customize > Plugins and upload this repository as a zip.
