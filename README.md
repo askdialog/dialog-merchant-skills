@@ -6,6 +6,8 @@ The `improve-search` skill starts from the searches your shoppers type and do no
 
 The `apply-brand-appearance` skill proposes the look of your assistant and of its product-page block from your brand (colours, fonts, a brand guide or a screenshot of your store), checks the text stays readable, and applies it only after you agree.
 
+The `dialog-setup-basics` skill holds what the three share (access check, reading what shoppers ask, agreement before publishing, refused writes); they load it themselves.
+
 ## Install
 
 1. In Claude, open Customize > Plugins and upload this repository as a zip.
