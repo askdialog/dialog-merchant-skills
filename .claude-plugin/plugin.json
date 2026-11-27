@@ -1,0 +1,11 @@
+{
+  "name": "dialog-merchant-skills",
+  "version": "0.1.0",
+  "description": "Set up your Dialog shopping assistant from Claude: audit and improve your product filters with the Dialog connector.",
+  "author": { "name": "Dialog", "url": "https://askdialog.com" },
+  "homepage": "https://askdialog.com",
+  "privacyPolicyUrl": "https://www.askdialog.com/privacy-policy",
+  "repository": "https://github.com/askdialog/dialog-merchant-skills",
+  "license": "MIT",
+  "keywords": ["dialog", "e-commerce", "product-filters", "shopping-assistant"]
+}

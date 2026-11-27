@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dialog": {
+      "type": "http",
+      "url": "https://mcp.askdialog.com/analytics"
+    }
+  }
+}
