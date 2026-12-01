@@ -102,7 +102,7 @@ Not checked: the account and the flag were not read, since reading Cognito or fl
 Before:
 - [ ] DEC-4619 is in production (the reviewers run the filters skill against the production MCP); DEC-4624 (search) and DEC-4625 (branding) skills merged if they are to be in the first version.
 - [ ] Test account ready as in section 4 (`mcpWrite`, write scope, writing role).
-- [ ] Icon: a square PNG, 512 to 2048 px, under 2 MB, in `.claude-plugin/icon.png` or `icon` in `plugin.json` (the only left validation warning). It becomes the listing icon only the first time the plugin is saved or submitted.
+- [x] Icon: a square PNG, 512 to 2048 px, under 2 MB, referenced by `icon` in `plugin.json` (added in #6). It becomes the listing icon only the first time the plugin is saved or submitted.
 - [ ] README: add the install line the validator advises (`/plugin install dialog-merchant-skills --marketplace askdialog/dialog-merchant-skills`), optional (advice only). Check README is at least 40 words: yes.
 - [ ] Decide on the privacy policy wording for Claude and write access (product owner and legal).
 - [ ] Raise `version` in `plugin.json` for each release.
