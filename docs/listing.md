@@ -71,7 +71,7 @@ Read from `plugin.json` and the README by the portal; paste or check:
 
 - **Name:** `dialog-merchant-skills`. Display name to set in the portal: Dialog. (Names must not be reserved or mistakable for a brand; this is Dialog's own.)
 - **One-liner:** Set up your Dialog shopping assistant from Claude: product filters, search and appearance, with you in control.
-- **Description:** Skills that teach Claude how to set up your Dialog shopping assistant with the Dialog connector. `setup-product-filters` audits your product filters against what your shoppers really ask, proposes a change set with the reason for each change, writes it as drafts, tests it and publishes only after you agree. `improve-search` does the same for the search settings. Further skills (appearance) ship as later versions. The plugin contains no code that runs and no secret: instructions for Claude and the address of the Dialog connector.
+- **Description:** Skills that teach Claude how to set up your Dialog shopping assistant with the Dialog connector. `setup-product-filters` audits your product filters against what your shoppers really ask, proposes a change set with the reason for each change, writes it as drafts, tests it and publishes only after you agree. `improve-search` does the same for the search settings. `apply-brand-appearance` proposes the look of the assistant and of its product-page block from your brand, checks the text stays readable, and applies it only after you agree. The plugin contains no code that runs and no secret: instructions for Claude and the address of the Dialog connector.
 - **Author / homepage / privacy:** Dialog, https://askdialog.com, https://www.askdialog.com/privacy-policy.
 - **Licence:** MIT.
 

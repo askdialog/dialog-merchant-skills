@@ -1,6 +1,6 @@
 ---
 name: dialog-setup-basics
-description: Shared rules of the Dialog setup skills (setup-product-filters, improve-search, apply-brand-appearance): access check, reading what shoppers ask, agreement before publishing, refused writes, and the terms to use. Those skills load it themselves; do not load it for a request of its own.
+description: "Shared rules of the Dialog setup skills (setup-product-filters, improve-search, apply-brand-appearance): access check, reading what shoppers ask, agreement before publishing, refused writes, and the terms to use. Those skills load it themselves; do not load it for a request of its own."
 user-invocable: false
 ---
 
